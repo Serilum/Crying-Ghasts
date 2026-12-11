@@ -1,7 +1,7 @@
 package com.serilum.cryingghasts;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.cryingghasts.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.cryingghasts.neoforge.events.NeoForgeGhastEvent;
 import com.serilum.cryingghasts.util.Reference;

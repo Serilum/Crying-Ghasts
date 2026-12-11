@@ -1,8 +1,8 @@
 package com.serilum.cryingghasts;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectivePlayerEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectivePlayerEvents;
 import com.serilum.cryingghasts.events.GhastEvent;
 import com.serilum.cryingghasts.util.Reference;
 import net.fabricmc.api.ModInitializer;
